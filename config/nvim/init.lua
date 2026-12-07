@@ -92,6 +92,9 @@ do
   -- block cursor
   -- vim.o.guicursor = 'n-v-c-i:block'
 
+  -- cursor line
+  vim.o.cursorline = true
+
   -- Minimal number of screen lines to keep above and below the cursor.
   vim.o.scrolloff = 10
 
