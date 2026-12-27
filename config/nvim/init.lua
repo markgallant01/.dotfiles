@@ -993,6 +993,15 @@ vim.keymap.set('n', '<S-Tab>', '<Cmd>BufferLineCyclePrev<CR>',
 vim.pack.add { { src = gh "nvim-neo-tree/neo-tree.nvim",
   version = vim.version.range '3.*' } }
 
+vim.keymap.set('n', '<leader>e', '<Cmd>Neotree toggle<CR>')
+
+require('neo-tree').setup({
+  close_if_last_window = true,
+  window = {
+    width = 30,
+  }
+})
+
 -- neo-tree deps
 vim.pack.add({
   gh("nvim-lua/plenary.nvim"),
