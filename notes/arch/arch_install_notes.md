@@ -410,6 +410,8 @@ to the fstab file so they auto mount at startup. Consult
 
 ### Newest to-do:
 
+* add a section about DuckStation. Download the official appimage it's
+the easiest way to run it. Maybe add a section for setting up the emulators
 * look at noctalia's widgets. not sure i like the media widget and there's
 an audio visualizer widget to look at
 * consider making a noctalia plugin that displays the current hyprland
